@@ -40,6 +40,8 @@ h1 em{display:block;font:400 .36em/.6 var(--s);color:var(--coral-txt);text-align
 
 .xp-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:36px;border-bottom:3px solid currentColor;padding-bottom:14px}
 .xp-head h2{font-size:clamp(54px,11vw,140px)}
+.xp-title{display:flex;align-items:center;gap:18px;min-width:0}
+.program-logo{width:clamp(78px,10vw,120px);height:auto;flex:none}
 .xp-head p{text-align:right;margin-left:auto}
 .client-head{margin-bottom:28px}
 .client-head em{font:400 52px/.7 var(--s);display:block}
@@ -71,6 +73,9 @@ figcaption{font-size:13px;font-weight:500;padding-top:6px}
 .masi .gal{flex-wrap:nowrap}
 .sbt{background:var(--agua)}
 .rental{background:var(--manteiga)}
+.rental-heading{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.rental-heading h3{margin:0}
+.rental-logo{width:clamp(72px,9vw,108px);height:auto;aspect-ratio:1;object-fit:contain;flex:none;mix-blend-mode:multiply}
 .bats{background:var(--damasco)}
 .about .cols .gal{margin-top:0}
 .about .gal{flex-wrap:nowrap}
@@ -101,6 +106,7 @@ nav{display:none}.brand{font-size:15px}
 .profile{display:block}
 .profile img{width:100%}
 @media(max-width:820px){.dj-head{grid-template-columns:1fr;gap:24px}}
+@media(max-width:820px){.xp-head{align-items:center}.xp-title{gap:10px}.program-logo{width:64px}.xp-head h2{font-size:clamp(42px,12vw,68px)}}
 
 /* janelas das fotos */
 .win{border:2px solid var(--ameixa);background:var(--ameixa);box-shadow:8px 8px 0 rgba(74,36,48,.22);transition:rotate .2s,translate .2s;rotate:-1.6deg}
@@ -295,6 +301,9 @@ h1 em{font-size:.42em;margin-left:0}
 .compact .thumbs{gap:14px;margin-top:24px}
 .win.star{width:min(320px,100%)}
 .rental .duo{gap:14px}
+.rental-heading{gap:12px}
+.rental-logo{width:64px}
+.rental-heading h3{font-size:clamp(34px,9vw,48px)}
 .script{font-size:66px}
 .faap-head{margin-bottom:28px}
 .award{margin-bottom:28px}
