@@ -354,3 +354,13 @@ html.phone-mode .brand{margin-right:0}
 .services .win img{aspect-ratio:1;object-fit:cover;object-position:top}
 .contact .split>.win{order:-1}
 }
+.about .cols p:not(.intro){margin-bottom:14px}
+.video a.play{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:320px;background:var(--coral);color:var(--ameixa);font-size:16px;font-weight:700}
+.video a.play b{font-size:48px;line-height:1}
+
+/* nichos em tópicos */
+.niches{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+.niches li{display:flex;align-items:center;gap:10px;background:var(--ameixa);color:var(--pessego);padding:9px 14px;border-radius:99px;font-size:14px;font-weight:700;line-height:1.25}
+.niches li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--coral)}
+.niches li:nth-child(3n+2)::before{background:var(--manteiga)}
+.niches li:nth-child(3n)::before{background:var(--agua)}

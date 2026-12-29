@@ -44,3 +44,9 @@ btn.addEventListener('click', () => setLang(root.lang !== 'en'));
     apply(o.dataset.view);
   }));
 })();
+
+// o LinkedIn recusa o vídeo incorporado quando o site é aberto direto do arquivo
+if (location.protocol === 'file:') {
+  const video = document.querySelector('.video iframe');
+  if (video) video.outerHTML = '<a class="play" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7494079077600030720/" target="_blank" rel="noopener"><b>▶</b><span class="pt">Assistir no LinkedIn</span><span class="en" lang="en">Watch on LinkedIn</span></a>';
+}
