@@ -328,11 +328,10 @@ html.phone-mode .brand{margin-right:0}
 .xp-head h2{font-size:13vw;max-width:100%}
 
 /* ordem das fotos no celular */
-.danielle .gal .win:nth-child(5){order:1}
-.danielle .gal .win:nth-child(3){order:2}
-.danielle .gal .win:nth-child(2){order:3}
-.danielle .gal .win:nth-child(4){order:4}
-.danielle .gal .win:nth-child(1){order:5}
+.danielle .gal .win:nth-child(4){order:1}
+.danielle .gal .win:nth-child(2){order:2}
+.danielle .gal .win:nth-child(1){order:3}
+.danielle .gal .win:nth-child(3){order:4}
 .sbt .gal .win:nth-child(5){order:1}
 .sbt .gal .win:nth-child(2){order:2}
 .sbt .gal .win:nth-child(4){order:3}
